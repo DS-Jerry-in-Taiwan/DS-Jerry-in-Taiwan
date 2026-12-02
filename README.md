@@ -91,3 +91,13 @@
 | **ML, CV & Quant** | XGBoost · Scikit-learn · YOLO · ResNet · OpenCV · Time-Series Analysis · Risk & Quantitative Systems |
 
 </details>
+
+---
+
+### 📈 Engineering Telemetry · 52 週開發脈動
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg" />
+  <img alt="Engineering Telemetry - 52-Week Contribution Velocity and Cadence" src="./assets/telemetry-dark.svg" width="100%" />
+</picture>

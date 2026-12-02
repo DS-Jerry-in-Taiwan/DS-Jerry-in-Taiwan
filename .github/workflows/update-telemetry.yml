@@ -1,0 +1,39 @@
+name: Update Engineering Telemetry SVGs
+
+on:
+  schedule:
+    # Runs daily at 00:30 UTC (08:30 Asia/Taipei)
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-telemetry:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate dual-mode Telemetry SVGs
+        env:
+          TELEMETRY_TOKEN: ${{ secrets.TELEMETRY_TOKEN }}
+        run: python3 scripts/generate_telemetry.py
+
+      - name: Commit updated SVGs if changed
+        run: |
+          if git diff --quiet assets/telemetry-dark.svg assets/telemetry-light.svg; then
+            echo "No telemetry changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/telemetry-dark.svg assets/telemetry-light.svg
+          git commit -m "chore(telemetry): refresh 52-week engineering telemetry SVGs"
+          git push
