@@ -1,0 +1,51 @@
+<svg width="860" height="205" viewBox="0 0 860 205" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f0f6ff"/>
+    </linearGradient>
+    <linearGradient id="heroAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <pattern id="heroDots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="rgba(31,35,40,0.08)"/>
+    </pattern>
+  </defs>
+
+  <rect x="1" y="1" width="858" height="203" rx="14" fill="url(#heroBg)" stroke="#d0d7de" stroke-width="1.5"/>
+  <rect x="1" y="1" width="858" height="203" rx="14" fill="url(#heroDots)"/>
+
+  <rect x="30" y="24" width="60" height="4" rx="2" fill="url(#heroAccent)"/>
+  <text x="30" y="64" fill="#1f2328" font-size="28" font-weight="800" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">Jerry Lee · 李岳駿</text>
+  <text x="30" y="92" fill="#0969da" font-size="14.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Senior AI &amp; AI Platform Engineer · LLM Systems · Hybrid Search</text>
+  <text x="30" y="118" fill="#57606a" font-size="13" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">7+ Years Production AI · Building Deterministic, Observable &amp; Rollback-Safe Systems</text>
+
+  <!-- Capability Pills (Pure Engineering, Zero Credentials/Contact) -->
+  <rect x="30" y="140" width="276" height="30" rx="7" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
+  <circle cx="46" cy="155" r="4" fill="#34d399"/>
+  <text x="58" y="159" fill="#1f2328" font-size="11.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Now: Durable Agent Orchestration</text>
+
+  <rect x="316" y="140" width="166" height="30" rx="7" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
+  <text x="332" y="159" fill="#57606a" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Single-GPU Serving</text>
+
+  <rect x="492" y="140" width="136" height="30" rx="7" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
+  <text x="508" y="159" fill="#57606a" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Taipei, Taiwan</text>
+
+  <!-- Right 3-Layer Stack Emblem -->
+  <g transform="translate(702, 36)">
+    <rect x="0" y="0" width="128" height="32" rx="7" fill="#f6f8fa" stroke="#38bdf8" stroke-width="1.3"/>
+    <text x="64" y="20" text-anchor="middle" fill="#1f2328" font-size="11.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">LLM &amp; Agents</text>
+
+    <line x1="64" y1="32" x2="64" y2="50" stroke="#57606a" stroke-width="1.2" stroke-dasharray="3,2"/>
+
+    <rect x="0" y="50" width="128" height="32" rx="7" fill="#f6f8fa" stroke="#818cf8" stroke-width="1.3"/>
+    <text x="64" y="70" text-anchor="middle" fill="#1f2328" font-size="11.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Hybrid Search</text>
+
+    <line x1="64" y1="82" x2="64" y2="100" stroke="#57606a" stroke-width="1.2" stroke-dasharray="3,2"/>
+
+    <rect x="0" y="100" width="128" height="32" rx="7" fill="#f6f8fa" stroke="#34d399" stroke-width="1.3"/>
+    <text x="64" y="120" text-anchor="middle" fill="#1f2328" font-size="11.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">Platform &amp; Ops</text>
+  </g>
+</svg>
