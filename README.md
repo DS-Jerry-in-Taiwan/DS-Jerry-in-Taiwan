@@ -10,71 +10,57 @@
 
 ---
 
-### 📡 Engineering Dispatch · 技術聚焦與近期推進快訊
+### 🗺️ Live System Blueprint · 架構拓撲 × 推進進度 × 技術聚焦
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dispatch-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/dispatch-light.svg" />
-  <img alt="Engineering Dispatch - Current Technical Focus and Progress" src="./assets/dispatch-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/blueprint-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/blueprint-light.svg" />
+  <img alt="Live System Blueprint v2.0 - Honest 2-Track Architecture and Live Project Status" src="./assets/blueprint-dark.svg" width="100%" />
 </picture>
 
 ---
 
-### 🗺️ System Architecture Map
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/arch-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/arch-light.svg" />
-  <img alt="AI Platform &amp; Agent Systems Architecture Map" src="./assets/arch-dark.svg" width="100%" />
-</picture>
-
----
-
-### 📦 Featured Public Systems · 進度與工程亮點
+### 📦 Public Repositories · 快速直達入口
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/DS-Jerry-in-Taiwan/modular-llm-serving">modular-llm-serving</a></b>
-      &nbsp;<code>ACTIVE · 80%</code><br/>
-      <sub>SINGLE-GPU MULTI-ENGINE SERVING</sub><br/><br/>
-      <code>████████░░ 80%</code><br/><br/>
-      <b>亮點：</b>單卡 GPU 常駐協同管理 <code>llama.cpp</code> 與 <code>ComfyUI</code>，以共用 FIFO Admission Queue、SQLite 任務持久化、Token/Context Budget 與 LLMOps 離線評測閘門避免 OOM 並確保可觀測。
+      <b><a href="https://github.com/DS-Jerry-in-Taiwan/modular-llm-serving">modular-llm-serving</a></b> &nbsp;<code>ACTIVE · 80%</code><br/>
+      <sub>單卡 GPU <code>llama.cpp</code> + <code>ComfyUI</code> 共用 FIFO 佇列、SQLite 持久化與離線評測閘門</sub>
     </td>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/DS-Jerry-in-Taiwan/agent-workflow-framework">agent-workflow-framework</a></b>
-      &nbsp;<code>v3.8.0 RELEASED</code><br/>
-      <sub>AGENT ORCHESTRATION &amp; GOVERNANCE</sub><br/><br/>
-      <code>█████████░ 95%</code><br/><br/>
-      <b>亮點：</b>將開發任務劃分為 L0–L4 五級風險與 HITL 抽審／強制委派機制，貫穿 <code>Intake → Routing → Validate Gate → Release Governance</code> 完整治理鏈路。
+      <b><a href="https://github.com/DS-Jerry-in-Taiwan/agent-workflow-framework">agent-workflow-framework</a></b> &nbsp;<code>v3.8.0</code><br/>
+      <sub>L0–L4 五級風險分級與 HITL 抽審，貫穿 Intake → Validate Gate → Release</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/DS-Jerry-in-Taiwan/mcp_gateway">mcp_gateway</a></b>
-      &nbsp;<code>v2.2 RELEASED</code><br/>
-      <sub>MCP TOOL SANDBOXING GATEWAY</sub><br/><br/>
-      <code>█████████░ 90%</code><br/><br/>
-      <b>亮點：</b>基於 FastAPI + FastMCP 打造「Brain → Gateway → Docker Worker」三層隔離架構，標準化跨容器工具呼叫與安全執行邊界。
+      <b><a href="https://github.com/DS-Jerry-in-Taiwan/mcp_gateway">mcp_gateway</a></b> &nbsp;<code>v2.2</code><br/>
+      <sub>FastAPI + FastMCP「Brain → Gateway → Docker Worker」三層隔離安全閘道</sub>
     </td>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/DS-Jerry-in-Taiwan/EA_trade_data_sys">EA_trade_data_sys</a></b>
-      &nbsp;<code>v3.0 · 50 E2E</code><br/>
-      <sub>QUANTITATIVE DATA GATEWAY</sub><br/><br/>
-      <code>██████████ 100%</code><br/><br/>
-      <b>亮點：</b>Docker 雙容器隔離 Wine/MT5 與 RPyC Proxy，單一 PID 1 Supervisor 管理 Unix Domain Socket NDJSON Tick 串流、原子 CSV 歷史快取、PostgreSQL ETL、Grafana 與 <b>50 項 E2E pytest</b>。
+      <b><a href="https://github.com/DS-Jerry-in-Taiwan/EA_trade_data_sys">EA_trade_data_sys</a></b> &nbsp;<code>v3.0 · 50 E2E</code><br/>
+      <sub>Docker 雙容器 Wine/MT5 報價閘道（UDS NDJSON ＋ Postgres ETL ＋ Grafana）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/DS-Jerry-in-Taiwan/EdgeGuard">EdgeGuard</a></b> &nbsp;<code>ACTIVE</code><br/>
+      <sub>GPU / Edge vLLM 自動化部署、效能基線壓測與異常自動回滾監控</sub>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/DS-Jerry-in-Taiwan/explain-ladder">explain-ladder</a></b> &nbsp;<code>ACTIVE</code><br/>
+      <sub>Karpathy 四級講解自動化管線（短文 → Mermaid 流程圖 → 互動 HTML → Manim 動畫）</sub>
     </td>
   </tr>
 </table>
 
 <details>
-<summary><b>展開其餘公開專案（EdgeGuard / explain-ladder / VQA）、工程原則與核心技術棧</b></summary>
+<summary><b>展開 Visual_Question_Answering、工程原則與核心技術棧</b></summary>
 
 <br/>
 
 #### More Public Repositories
-- **[EdgeGuard](https://github.com/DS-Jerry-in-Taiwan/EdgeGuard)** `ACTIVE` — 邊緣 AI / GPU vLLM 自動化部署、效能基線壓測與異常回滾監控。
-- **[explain-ladder](https://github.com/DS-Jerry-in-Taiwan/explain-ladder)** `ACTIVE` — Karpathy 四級講解自動化管線（ASD-STE100 短文 → Mermaid 流程圖 → 互動單頁 HTML → Manim + Piper TTS 動畫）。
 - **[Visual_Question_Answering](https://github.com/DS-Jerry-in-Taiwan/Visual_Question_Answering)** `MVP` — VLM-RAG + ChromaDB + FastAPI，支援以自然語言對話檢索長時數監控影像事件。
 
 #### Engineering Principles
@@ -101,3 +87,5 @@
   <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg" />
   <img alt="Engineering Telemetry - 52-Week Contribution Velocity and Cadence" src="./assets/telemetry-dark.svg" width="100%" />
 </picture>
+
+<div align="right"><sub>Profile Release <code>v2.0.0</code></sub></div>
